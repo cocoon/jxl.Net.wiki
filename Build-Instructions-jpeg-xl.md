@@ -121,3 +121,7 @@ in CMAKE GUI press
 
 In Visual Studio:
 * Build
+
+#### Workaround
+If build fails it might help to switch "Platform Toolset" to "LLVM (clang-cl)"
+![](https://user-images.githubusercontent.com/1071741/110167871-ab0b3f80-7df6-11eb-9fbd-9e581c5f7a49.jpg)

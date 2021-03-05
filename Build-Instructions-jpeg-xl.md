@@ -50,6 +50,7 @@ The files can then be found here:
 ### Clone jpeg-xl and prepare for cmake
 ```
 git clone --recursive https://gitlab.com/wg1/jpeg-xl
+git checkout 5175d11717f3c48cf506a2c0e0afb070392ae296
 cd jpeg-xl
 mkdir build
 cd build

@@ -52,6 +52,7 @@ The files can then be found here:
 git clone --recursive https://gitlab.com/wg1/jpeg-xl
 cd jpeg-xl
 git checkout 5175d11717f3c48cf506a2c0e0afb070392ae296
+#fix build:  add #include <atomic> to the lib/jxl/butteraugli/butteraugli.h 
 mkdir build
 cd build
 cmake ..

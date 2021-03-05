@@ -1,8 +1,11 @@
 # Build Instructions
 
+* ALWAYS CHECK current issues (like current required fix to build: https://gitlab.com/wg1/jpeg-xl/-/issues/156)
+
 ## Official instructions
 * The official instructions can be found here: https://gitlab.com/wg1/jpeg-xl/-/blob/master/README.md
 * For Win64: https://gitlab.com/wg1/jpeg-xl/-/blob/master/doc/developing_in_windows.md
+
 
 ## Visual Studio 2019
 

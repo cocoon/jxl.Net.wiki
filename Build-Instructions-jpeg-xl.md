@@ -11,6 +11,9 @@
 
 ### Prerequisites
 
+### CMAKE GUI
+* https://cmake.org/download/
+
 #### Install vcpkg
 * Guide: https://docs.microsoft.com/en-us/cpp/build/install-vcpkg
 * Official Page: https://vcpkg.readthedocs.io/

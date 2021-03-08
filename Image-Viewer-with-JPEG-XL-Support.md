@@ -43,3 +43,11 @@ Shows thumbnails in Windows Explorer for jpeg-xl files using WIC (Windows Imagin
 ## jxl-winthumb
 A JPEG XL (*.jxl) thumbnail handler for Windows File Explorer
 * https://github.com/saschanaz/jxl-winthumb
+
+## MegaPixel-QT (Python)
+Lightweight Encoder GUI for multiple encoders including jpeg-xl  
+https://github.com/Alkl58/MegaPixel-Qt  
+
+## MegaPixel (WPF) [currently discontinued]
+Lightweight Encoder GUI for multiple encoders including jpeg-xl  
+https://github.com/Alkl58/MegaPixel

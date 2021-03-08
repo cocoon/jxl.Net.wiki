@@ -28,6 +28,12 @@ https://imagemagick.org
 * jpeg-xl support was added in Version 7.0.10-54
 * [Changelog](https://github.com/ImageMagick/ImageMagick/blob/main/ChangeLog)
 
+# Online Tools
+
+## Sqoosh (GoogleChromeLabs)
+https://squoosh.app/
+*[Github](https://github.com/GoogleChromeLabs/squoosh)
+
 # Others
 
 ## jpegxl-wic

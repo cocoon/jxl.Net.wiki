@@ -1,0 +1,39 @@
+# Image Viewers
+
+## XnView
+https://www.xnview.com
+
+* jpeg-xl 0.1 support was added in Version 0.97.0 ([Tracker](https://www.xnview.com/mantisbt/view.php?id=1845))
+* jpeg-xl 0.3 support was added in Version 0.98.2 ([Tracker](https://www.xnview.com/mantisbt/view.php?id=1976))
+* [Changelog](https://newsgroup.xnview.com/viewforum.php?f=82)
+
+## ImageGlass
+https://imageglass.org/
+
+* jpeg-xl support was added in Version x ([Tracker](https://github.com/d2phap/ImageGlass/pull/962))
+* jpeg-xl support is broken on later versions currently, because of a bug in later ImageMagick versions
+
+### working revision
+```
+git clone --recursive https://github.com/d2phap/ImageGlass
+cd ImageGlass
+git checkout -b jpegxl 16c7f9a64b61b5122ac30451dacda356c164d92e
+```
+
+# Tools
+
+## ImageMagick
+https://imagemagick.org
+
+* jpeg-xl support was added in Version 7.0.10-54
+* [Changelog](https://github.com/ImageMagick/ImageMagick/blob/main/ChangeLog)
+
+# Others
+
+## jpegxl-wic
+Shows thumbnails in Windows Explorer for jpeg-xl files using WIC (Windows Imaging Component)
+* https://github.com/mirillis/jpegxl-wic
+
+## jxl-winthumb
+A JPEG XL (*.jxl) thumbnail handler for Windows File Explorer
+https://github.com/saschanaz/jxl-winthumb

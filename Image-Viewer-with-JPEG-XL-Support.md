@@ -32,7 +32,7 @@ https://imagemagick.org
 
 ## Sqoosh (GoogleChromeLabs)
 https://squoosh.app/
-*[Github](https://github.com/GoogleChromeLabs/squoosh)
+* [Github](https://github.com/GoogleChromeLabs/squoosh)
 
 # Others
 
@@ -42,4 +42,4 @@ Shows thumbnails in Windows Explorer for jpeg-xl files using WIC (Windows Imagin
 
 ## jxl-winthumb
 A JPEG XL (*.jxl) thumbnail handler for Windows File Explorer
-https://github.com/saschanaz/jxl-winthumb
+* https://github.com/saschanaz/jxl-winthumb

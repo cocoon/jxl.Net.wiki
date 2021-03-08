@@ -1,6 +1,10 @@
 # Build Instructions
 
-* ALWAYS CHECK current issues (like current required fix to build: https://gitlab.com/wg1/jpeg-xl/-/issues/156)
+## Always check current issues 
+* 0.3.3: 
+1. https://gitlab.com/wg1/jpeg-xl/-/issues/165 (apply with: ```git apply < patchfilename.diff```)
+2. https://gitlab.com/wg1/jpeg-xl/-/issues/166#note_523689644
+* 0.3.2: required fix to build: https://gitlab.com/wg1/jpeg-xl/-/issues/156
 
 ## Official instructions
 * The official instructions can be found here: https://gitlab.com/wg1/jpeg-xl/-/blob/master/README.md

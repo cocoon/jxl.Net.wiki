@@ -10,7 +10,7 @@ https://www.xnview.com
 ## ImageGlass
 https://imageglass.org/
 
-* jpeg-xl support was added in Version x ([Tracker](https://github.com/d2phap/ImageGlass/pull/962))
+* jpeg-xl support was added Jan 9 2021 ([Tracker](https://github.com/d2phap/ImageGlass/pull/962))
 * jpeg-xl support is broken on later versions currently, because of a bug in later ImageMagick versions
 
 ### working revision

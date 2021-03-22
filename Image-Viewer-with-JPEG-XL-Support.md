@@ -8,11 +8,12 @@ https://www.xnview.com
 * [Changelog](https://newsgroup.xnview.com/viewforum.php?f=82)
 
 ## ImageGlass
-https://imageglass.org/
+https://imageglass.org/  
+https://github.com/d2phap/ImageGlass
 
 * jpeg-xl support was added Jan 9 2021 ([Tracker](https://github.com/d2phap/ImageGlass/pull/962))
-* jpeg-xl support is broken on later versions currently, because of a bug in later ImageMagick versions  
-  (now fixed in ImageMagick 7.0.11-4 / Magick.Native.2021.3.21.236, waiting for new Magick.NET release)
+* jpeg-xl support is broken currently, because of a bug in ImageMagick version 7.0.11-3 and below  
+  (now fixed in ImageMagick 7.0.11-4 / Magick.Native.2021.3.21.236 / Magick.NET 7.23.3.0)
 
 ### partially working revision
 ```

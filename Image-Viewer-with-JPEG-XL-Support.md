@@ -15,12 +15,6 @@ https://github.com/d2phap/ImageGlass
 * jpeg-xl support is broken currently, because of a bug in ImageMagick version 7.0.11-3 and below  
   (now fixed in ImageMagick 7.0.11-4 / Magick.Native.2021.3.21.236 / Magick.NET 7.23.3.0)
 
-### partially working revision
-```
-git clone --recursive https://github.com/d2phap/ImageGlass
-cd ImageGlass
-git checkout -b jpegxl 16c7f9a64b61b5122ac30451dacda356c164d92e
-```
 
 # Tools
 

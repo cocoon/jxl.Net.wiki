@@ -108,9 +108,27 @@ TEST(DecodeTest, JxlSignatureCheckTest) {
                                    0, 0, 0, 0, 0,    0,    0,    0};
 ```
 
-[decode.cc](https://gitlab.com/wg1/jpeg-xl/-/blob/v0.3.7/lib/jxl/decode.cc#L127)  
+[decode.cc ReadSignature](https://gitlab.com/wg1/jpeg-xl/-/blob/v0.3.7/lib/jxl/decode.cc#L109)  
   
 ```
+JxlSignature ReadSignature(const uint8_t* buf, size_t len, size_t* pos) {
+  if (*pos >= len) return JXL_SIG_NOT_ENOUGH_BYTES;
+
+  buf += *pos;
+  len -= *pos;
+
+  // JPEG XL codestream: 0xff 0x0a
+  if (len >= 1 && buf[0] == 0xff) {
+    if (len < 2) {
+      return JXL_SIG_NOT_ENOUGH_BYTES;
+    } else if (buf[1] == jxl::kCodestreamMarker) {
+      *pos += 2;
+      return JXL_SIG_CODESTREAM;
+    } else {
+      return JXL_SIG_INVALID;
+    }
+  }
+
   // JPEG XL container
   if (len >= 1 && buf[0] == 0) {
     if (len < 12) {
@@ -124,5 +142,8 @@ TEST(DecodeTest, JxlSignatureCheckTest) {
     } else {
       return JXL_SIG_INVALID;
     }
+  }
 
+  return JXL_SIG_INVALID;
+}
 ``` 

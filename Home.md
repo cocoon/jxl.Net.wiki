@@ -3,6 +3,7 @@ Welcome to the jxl.Net wiki!
 # Table of Contents  
 * [Where to get encoder and decoder binaries](https://github.com/cocoon/jxl.Net/wiki/Where-to-get-encoder-and-decoder-binaries)
 * [Build Instructions jpeg xl](https://github.com/cocoon/jxl.Net/wiki/Build-Instructions-jpeg-xl)
+* [JPEG-XL Header Magic Bytes](https://github.com/cocoon/jxl.Net/wiki/jpeg-xl-header-magic-bytes)
 
 ## Changelog
 * [jpeg-xl Chanelog](https://gitlab.com/wg1/jpeg-xl/-/raw/master/debian/changelog)

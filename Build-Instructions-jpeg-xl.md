@@ -1,6 +1,8 @@
 # Build Instructions
 
 ## Always check current issues 
+new Home: https://github.com/libjxl/libjxl/issues
+
 * 0.3.3: 
 1. https://gitlab.com/wg1/jpeg-xl/-/issues/165 (apply with: ```git apply < patchfilename.diff```)
 2. https://gitlab.com/wg1/jpeg-xl/-/issues/166#note_523689644

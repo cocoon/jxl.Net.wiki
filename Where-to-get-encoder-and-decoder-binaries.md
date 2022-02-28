@@ -1,5 +1,12 @@
 This project requires the binaries for the official encoder (cjxl.exe) and decoder (djxl.exe).
 
+Official Releases
+* [Github Releases](https://github.com/libjxl/libjxl/releases)
+
+Official Development Artifacts for Linux/Windows (unstable)
+* [Github Actions](https://github.com/libjxl/libjxl/actions/workflows/release.yaml)
+* example: https://github.com/libjxl/libjxl/actions/runs/1895856145#artifacts
+
 Compile on your own:
 * [Build Instructions](https://github.com/cocoon/jxl.Net/wiki/Build-Instructions)
 

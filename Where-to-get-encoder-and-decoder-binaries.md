@@ -14,6 +14,7 @@ Compile on your own:
 * [Build Instructions](https://github.com/cocoon/jxl.Net/wiki/Build-Instructions)
 
 Or precompiled ones can be found here:
-* [Doom9-Forum](https://forum.doom9.org/showthread.php?t=174300&page=20)
+* (DELETED) [Doom9-Forum](https://forum.doom9.org/showthread.php?t=174300&page=20)
+* [Doom9-Forum Archived](https://web.archive.org/web/20220711070443/https://forum.doom9.org/showthread.php?t=174300)
 
 

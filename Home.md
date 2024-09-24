@@ -6,7 +6,7 @@ Welcome to the jxl.Net wiki!
 * [JPEG-XL Header Magic Bytes](https://github.com/cocoon/jxl.Net/wiki/jpeg-xl-header-magic-bytes)
 
 ## Changelog
-* [jpeg-xl Chanelog](https://github.com/libjxl/libjxl/blob/main/debian/changelog)
+* [jpeg-xl Changelog](https://github.com/libjxl/libjxl/blob/main/CHANGELOG.md)
 
 ## Broken versions
 * 0.3.5 | CRITICAL: 0.3.5 can produce invalid bitstreams and does not decode valid bitstreams

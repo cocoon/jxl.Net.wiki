@@ -11,7 +11,7 @@ Official Development Artifacts for Linux/Windows (unstable)
 * example: https://github.com/libjxl/libjxl/actions/runs/1895856145#artifacts
 
 Compile on your own:
-* [Build Instructions](https://github.com/cocoon/jxl.Net/wiki/Build-Instructions)
+* [Build Instructions](https://github.com/cocoon/jxl.Net/wiki/Build-Instructions-jpeg-xl)
 
 Or precompiled ones can be found here:
 * (DELETED) [Doom9-Forum](https://forum.doom9.org/showthread.php?t=174300&page=20)

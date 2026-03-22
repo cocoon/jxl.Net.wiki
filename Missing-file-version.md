@@ -2,4 +2,4 @@ As the developers currently don't see it as a problem, that the released binarie
 https://github.com/electron/rcedit/releases/
 
 `rcedit-x64.exe cjxl.exe --set-file-version 0.12.0`
-
+`rcedit-x64.exe djxl.exe --set-file-version 0.12.0`

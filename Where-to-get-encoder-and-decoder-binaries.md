@@ -7,7 +7,7 @@ Nightly Dev Builds
 * https://artifacts.lucaversari.it/libjxl/libjxl/latest/
 
 Official Development Artifacts for Linux/Windows (unstable)
-* [Github Actions](https://github.com/libjxl/libjxl/actions/workflows/release.yaml)
+* [Github Actions](https://github.com/libjxl/libjxl/actions/workflows/release.yaml?query=branch%3Amain)
 * example: https://github.com/libjxl/libjxl/actions/runs/1895856145#artifacts
 
 Compile on your own:
